@@ -7,7 +7,7 @@ A reliable, lightweight data ingestion web application built with **Python**, **
 
 ## 📌 Project Overview & Problem Statement
 
-In distributed systems and cloud databases, **data redundancy** wastes storage, skews analytics, degrades query performance, and leads to inconsistencies across services. A fundamental challenge in data ingestion pipelines is ensuring that duplicate records are caught early—before they corrupt storage layers.
+In distributed systems and cloud databases, **data redundancy** wastes storage, Skews analytics, degrades query performance, and leads to inconsistencies across services. A fundamental challenge in data ingestion pipelines is ensuring that duplicate records are caught early—before they corrupt storage layers.
 
 This project implements a **Data Redundancy Removal System** that:
 1. Ingests user records consisting of `name` and `email`.
